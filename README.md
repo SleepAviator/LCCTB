@@ -4,7 +4,7 @@ A measured comparison of Ollama Qwen4 BF16 and Q4_K_M at 1, 2, 4, 8 and 16 concu
 
 ## Results
 
-| Concurrent sessions | BF16 aggregate TPS | Q4_K_M aggregate TPS | BF16 median TTFT (s) | Q4_K_M median TTFT (s) |
+| Concurrent sessions | **Qwen4** BF16 aggregate TPS | **Qwen4** Q4_K_M aggregate TPS | **Qwen4** BF16 median TTFT (s) | **Qwen4** Q4_K_M median TTFT (s) |
 |---:|---:|---:|---:|---:|
 | 1 | 25.94 | 32.77 | 0.56 | 0.41 |
 | 2 | 27.50 | 31.66 | 1.09 | 1.11 |
