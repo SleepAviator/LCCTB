@@ -1,0 +1,11 @@
+model,concurrency,median_group_output_tps,median_ttft_s,median_latency_s,median_per_request_decode_tps,min_group_tps,max_group_tps
+qwen4:35b-a3b-bf16,1,25.94,0.56,2.24,34.76,2.98,29.85
+qwen4:35b-a3b-bf16,2,27.5,1.09,3.62,26.09,6.59,39.02
+qwen4:35b-a3b-bf16,4,50.86,1.98,4.32,22.14,13.59,51.59
+qwen4:35b-a3b-bf16,8,85.24,2.48,5.22,19.74,72.71,98.0
+qwen4:35b-a3b-bf16,16,29.96,22.55,31.59,8.37,9.54,34.15
+qwen4:latest,1,32.77,0.41,1.53,46.05,7.22,33.53
+qwen4:latest,2,31.66,1.11,3.08,33.71,11.33,45.96
+qwen4:latest,4,60.99,1.5,3.34,29.95,21.68,70.89
+qwen4:latest,8,56.71,3.29,6.63,15.18,53.17,69.15
+qwen4:latest,16,49.04,9.21,14.94,10.82,19.87,60.71

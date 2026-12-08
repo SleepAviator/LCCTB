@@ -1,0 +1,2 @@
+cpu,gpu,count,vram_gib_each,driver,ollama
+Intel Xeon Gold 6248R,NVIDIA A100 PCIe,4,40,580.178.04,0.40.21
