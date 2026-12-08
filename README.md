@@ -2,6 +2,18 @@
 
 A measured comparison of Ollama Qwen4 BF16 and Q4_K_M at 1, 2, 4, 8 and 16 concurrent requests. Open [the report](index.html) in a browser.
 
+## Results
+
+| Concurrent sessions | BF16 aggregate TPS | Q4_K_M aggregate TPS | BF16 median TTFT (s) | Q4_K_M median TTFT (s) |
+|---:|---:|---:|---:|---:|
+| 1 | 25.94 | 32.77 | 0.56 | 0.41 |
+| 2 | 27.50 | 31.66 | 1.09 | 1.11 |
+| 4 | 50.86 | 60.99 | 1.98 | 1.50 |
+| 8 | 85.24 | 56.71 | 2.48 | 3.29 |
+| 16 | 29.96 | 49.04 | 22.55 | 9.21 |
+
+Aggregate TPS is median group output tokens per wall-clock second across three runs. TTFT is median time to first token per request. These results use the same 14,835-token prompt repeatedly and include prompt-cache effects.
+
 ## What was measured
 
 Each request used a 14,835-token synthetic prompt, a 32,768-token context limit and up to 128 generated tokens. Each model and concurrency level ran three groups after a short warmup. Aggregate output TPS is total generated tokens divided by the elapsed wall time from the first request start to the last completion in that group. Median TTFT and latency are calculated across individual requests. All 186 requests completed.
