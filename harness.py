@@ -2,7 +2,7 @@ import concurrent.futures,csv,json,os,subprocess,threading,time,urllib.request,u
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 BASE=os.environ.get('OLLAMA_URL','http://127.0.0.1:11515').rstrip('/')
-MODELS=['qwen4:35b-a3b-bf16','qwen4:latest']
+MODELS=os.environ.get('BENCHMARK_MODELS','qwen4:35b-a3b-bf16,qwen4:latest').split(',')
 LEVELS=[1,2,4,8,16]
 FIELDS=['model','concurrency','round','request','status','error','elapsed_s','ttft_s','prompt_tokens','output_tokens','eval_s','decode_tps','wall_start','wall_end']
 lock=threading.Lock();stop=threading.Event()
